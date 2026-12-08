@@ -7,7 +7,6 @@ Created on Thu Dec  4 11:06:38 2025
 
 import os
 
-os.chdir(r"C:\Users\hp\Documents\AoC2025")
 import pandas as pd
 from tqdm import tqdm
 with open('04r.txt', 'r') as file:
