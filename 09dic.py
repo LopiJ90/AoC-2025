@@ -5,7 +5,6 @@ Created on Tue Dec  9 13:48:14 2025
 @author: lopif
 """
 import os
-os.chdir(r"C:\Users\lopif\OneDrive\Documenti\AoC25")
 import pandas as pd
 from tqdm import tqdm
 with open('09.txt', 'r') as file:
